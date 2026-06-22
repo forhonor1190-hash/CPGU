@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta http-equiv="Expires" content="0" />
+    <title>Поиск сведений в реестрах и перечнях</title>
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&family=PT+Serif:wght@700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="page">
+      <header class="header">
+        <div class="header__inner">
+          <h1 class="header__title">Поиск сведений в реестрах и перечнях</h1>
+          <p class="header__subtitle">
+            Проверка наличия физических и юридических лиц в реестрах<br />
+            Минюста России и перечне Росфинмониторинга
+          </p>
+        </div>
+      </header>
+
+      <main class="main">
+        <section class="search-panel" aria-label="Поиск">
+          <form id="search-form" class="search-form" role="search">
+            <label class="search-form__label" for="search-input">
+              Наименование лица или организации
+            </label>
+            <div class="search-form__row">
+              <input
+                id="search-input"
+                class="search-form__input"
+                type="search"
+                name="query"
+                placeholder="Введите полное или частичное наименование"
+                autocomplete="off"
+                enterkeyhint="search"
+              />
+              <button id="search-button" class="search-form__button" type="submit">
+                Найти
+              </button>
+            </div>
+            <p class="search-form__hint">
+              Поиск выполняется по частичному совпадению наименования
+            </p>
+          </form>
+          <p id="data-status" class="data-status" aria-live="polite"></p>
+        </section>
+
+        <section class="results-panel" aria-label="Результаты поиска">
+          <div id="results" class="results" aria-live="polite"></div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <p class="footer__text">
+          Сведения формируются на основании данных из трех источников: "Перечень террористов и экстремистов" Росфинмониторинга, "Реестр иностранных агентов" и "Реестр иностранных и международных организаций, деятельность которых признана нежелательной на территории Российской Федерации" Минюста России
+        </p>
+      </footer>
+    </div>
+
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>
